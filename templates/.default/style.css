@@ -1,0 +1,51 @@
+.checkout-checkbox-agree {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 20px 0;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #333;
+}
+
+.checkout-checkbox-agree__input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.checkout-checkbox-agree__custom {
+    flex-shrink: 0;
+    width: 18px;
+    height: 18px;
+    border: 2px solid #aaa;
+    border-radius: 3px;
+    position: relative;
+    margin-top: 3px;
+    transition: all 0.2s;
+}
+
+.checkout-checkbox-agree__input:checked + .checkout-checkbox-agree__custom::after {
+    content: "";
+    position: absolute;
+    left: 4px;
+    top: 0px;
+    width: 6px;
+    height: 10px;
+    border: solid #000;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+
+.checkout-checkbox-agree__text {
+    display: inline-block;
+}
+
+.checkout-checkbox-agree__text a {
+    color: #adaa78;
+    text-decoration: underline;
+}
+
+.checkout-checkbox-agree__text a:hover {
+    text-decoration: none;
+}
